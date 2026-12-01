@@ -1,0 +1,10 @@
+Deleting [day16-2a202603616a]...
+.........................done.
+Deleted service [day16-2a202603616a].
+Deleted secret [day16-2a202603616a-llm-api-key].
+deleted service account [day16-2a202603616a@project-434feb9d-e027-41e5-823.iam.gserviceaccount.com]
+Delete request issued for: [day16-2a202603616a]
+Waiting for operation [projects/project-434feb9d-e027-41e5-823/locations/us-central1/operations/aaf924f6-2e43-4257-b5f0-7d0f00aef7cd] to complete...
+...............done.
+Deleted repository [day16-2a202603616a].
+cleanup_ok lab=day16-2a202603616a

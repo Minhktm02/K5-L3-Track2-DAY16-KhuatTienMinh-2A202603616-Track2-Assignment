@@ -1,0 +1,11 @@
+Updated IAM policy for secret [day16-2a202603616a-llm-api-key].
+Deploying container to Cloud Run service [day16-2a202603616a] in project [project-434feb9d-e027-41e5-823] region [us-central1]
+Deploying...
+Setting IAM Policy....................................done
+Creating Revision................................................................................................................................................................................................................................done
+Routing traffic.....done
+Done.
+Service [day16-2a202603616a] revision [day16-2a202603616a-00003-mzq] has been deployed and is serving 100 percent of traffic.
+Service URL: https://day16-2a202603616a-775349726115.us-central1.run.app
+Proxy locally with: gcloud run services proxy day16-2a202603616a --region us-central1 --project project-434feb9d-e027-41e5-823
+Deployed v1 (sha256:d5c42e45f962ec448478aa97f0f43dc377a99cc3daeb8991461d4b0d537a54c1).

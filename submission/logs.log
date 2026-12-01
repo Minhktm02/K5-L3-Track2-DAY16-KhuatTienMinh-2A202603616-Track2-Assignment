@@ -1,0 +1,25 @@
+2026-12-01 15:11:57 INFO:     169.254.169.126:49230 - "POST /chat HTTP/1.1" 502 Bad Gateway
+2026-12-01 15:15:21 INFO:     Started server process [1]
+2026-12-01 15:15:21 INFO:     Waiting for application startup.
+2026-12-01 15:15:23 INFO:     agent_ready version=v1 provider=gemini model=gemini-3.1-flash-lite
+2026-12-01 15:15:23 INFO:     Application startup complete.
+2026-12-01 15:15:23 INFO:     Uvicorn running on http://0.0.0.0:8080 (Press CTRL+C to quit)
+2026-12-01 15:15:26 INFO:     169.254.169.126:31587 - "GET /ready HTTP/1.1" 200 OK
+2026-12-01 15:15:32 INFO:     Shutting down
+2026-12-01 15:15:32 INFO:     Waiting for application shutdown.
+2026-12-01 15:15:32 INFO:     Application shutdown complete.
+2026-12-01 15:15:32 INFO:     Finished server process [1]
+2026-12-01 15:15:35 GET 200 https://day16-2a202603616a-7zp5tbwxma-uc.a.run.app/ready
+2026-12-01 15:15:35 INFO:     169.254.169.126:6972 - "GET /ready HTTP/1.1" 200 OK
+2026-12-01 15:15:36 GET 200 https://day16-2a202603616a-7zp5tbwxma-uc.a.run.app/version
+2026-12-01 15:15:36 INFO:     169.254.169.126:6978 - "GET /version HTTP/1.1" 200 OK
+2026-12-01 15:15:36 POST 502 https://day16-2a202603616a-7zp5tbwxma-uc.a.run.app/chat
+2026-12-01 15:15:48 WARNING:  chat_failed request_id=b7fdab5233064db4b7de83747f24eb13 error_type=GoogleAPIError
+2026-12-01 15:15:48 INFO:     169.254.169.126:6980 - "POST /chat HTTP/1.1" 502 Bad Gateway
+2026-12-01 15:17:15 GET 200 https://day16-2a202603616a-7zp5tbwxma-uc.a.run.app/ready
+2026-12-01 15:17:15 INFO:     169.254.169.126:39522 - "GET /ready HTTP/1.1" 200 OK
+2026-12-01 15:17:15 GET 200 https://day16-2a202603616a-7zp5tbwxma-uc.a.run.app/version
+2026-12-01 15:17:15 INFO:     169.254.169.126:39526 - "GET /version HTTP/1.1" 200 OK
+2026-12-01 15:17:16 POST 200 https://day16-2a202603616a-7zp5tbwxma-uc.a.run.app/chat
+2026-12-01 15:17:17 INFO:     chat_ok request_id=d9979b76596946a68c8d186baed1042a version=v1 latency_ms=1238 tool_calls=1
+2026-12-01 15:17:17 INFO:     169.254.169.126:39536 - "POST /chat HTTP/1.1" 200 OK
